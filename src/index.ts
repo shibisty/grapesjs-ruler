@@ -47,12 +47,6 @@ export interface RulerApi {
   refresh(): void;
 }
 
-declare module 'grapesjs' {
-  interface Editor {
-    Ruler?: RulerApi;
-  }
-}
-
 function grapesjsRuler(editor: Editor, options: RulerOptions = {}): void {
   const opts = resolveOptions(options);
   const offControl = registerControl(editor, META, () => publicOptions(opts), (patch) => {

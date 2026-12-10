@@ -19,7 +19,7 @@
   "sideEffects": false,
   "scripts": {
     "dev": "vite",
-    "build": "vite build && tsc -p tsconfig.json --emitDeclarationOnly && node -e \"require('fs').copyFileSync('dist/grapesjs-ruler.umd.cjs','dist/grapesjs-ruler.umd.js')\"",
+    "build": "vite build && tsc -p tsconfig.json --emitDeclarationOnly && node scripts/augment-dts.mjs && node -e \"require('fs').copyFileSync('dist/grapesjs-ruler.umd.cjs','dist/grapesjs-ruler.umd.js')\"",
     "typecheck": "tsc -p tsconfig.json --noEmit && tsc -p tsconfig.test.json",
     "test": "vitest run",
     "test:watch": "vitest",
