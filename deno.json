@@ -1,0 +1,36 @@
+{
+  "name": "@shibisty/grapesjs-ruler",
+  "version": "0.3.1",
+  "description": "GrapesJS plugin: Photoshop-like rulers around the canvas, a crosshair that follows the cursor (also over the empty area around tablet/mobile frames) and draggable guides.",
+  "license": "MIT",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "imports": {
+    "grapesjs": "npm:grapesjs@^0.21.13"
+  },
+  "unstable": [
+    "sloppy-imports"
+  ],
+  "nodeModulesDir": "none",
+  "minimumDependencyAge": 0,
+  "compilerOptions": {
+    "lib": [
+      "dom",
+      "dom.iterable",
+      "esnext"
+    ],
+    "noImplicitOverride": false
+  },
+  "publish": {
+    "include": [
+      "src",
+      "README.md",
+      "LICENSE"
+    ],
+    "exclude": [
+      "src/**/*.test.ts",
+      "src/**/*.spec.ts"
+    ]
+  }
+}
